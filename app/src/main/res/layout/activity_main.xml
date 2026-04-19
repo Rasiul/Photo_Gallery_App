@@ -1,0 +1,57 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <HorizontalScrollView
+        android:id="@+id/tabBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout android:orientation="horizontal">
+
+            <Button android:text="All" android:id="@+id/tabAll"/>
+            <Button android:text="Nature" android:id="@+id/tabNature"/>
+            <Button android:text="City" android:id="@+id/tabCity"/>
+            <Button android:text="Animals" android:id="@+id/tabAnimals"/>
+            <Button android:text="Food" android:id="@+id/tabFood"/>
+            <Button android:text="Travel" android:id="@+id/tabTravel"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+
+    <LinearLayout
+        android:id="@+id/selectionBar"
+        android:layout_below="@id/tabBar"
+        android:visibility="gone"
+        android:orientation="horizontal"
+        android:background="#333"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/txtSelected"
+            android:textColor="#FFF"
+            android:layout_weight="1"/>
+
+        <Button android:id="@+id/btnDelete" android:text="Delete"/>
+        <Button android:id="@+id/btnShare" android:text="Share"/>
+    </LinearLayout>
+
+
+    <GridView
+        android:id="@+id/gridView"
+        android:layout_below="@id/selectionBar"
+        android:numColumns="2"
+        android:verticalSpacing="8dp"
+        android:horizontalSpacing="8dp"
+        android:stretchMode="columnWidth"/>
+
+
+    <Button
+        android:id="@+id/fab"
+        android:text="+"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"/>
+</RelativeLayout>
